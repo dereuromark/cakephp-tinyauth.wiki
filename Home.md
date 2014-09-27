@@ -1,6 +1,20 @@
 # TinyAuth CakePHP plugin
 The fast and easy way for user authorization in CakePHP 3.x applications.
 
+## Basic Features
+- Singe or multi role
+- DB (dynamic) or Configure based role definition
+- INI file (static) based access rights (controller-action/role setup)
+- Lightweight and incredibly fast
+
+Do NOT use if
+- you need ROW based access
+- you want to dynamically adjust access rights (or enhance it with a web frontend yourself)
+
+Planned features (not yet available):
+- AuthShell for easy CLI access / setup
+- Web frontend to optionally allow dynamic access rights
+
 ## Upgrade/Migration guide from 2.x
 Coming from the Tools plugin in 2.x, the following changed for the 3.x version:
 
