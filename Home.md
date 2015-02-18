@@ -1,6 +1,9 @@
 # TinyAuth CakePHP plugin
 The fast and easy way for user authorization in CakePHP 3.x applications.
 
+NOTE: Docs will now move into [repo](https://github.com/dereuromark/cakephp-tinyauth/tree/master/docs).
+
+
 ## Basic Features
 - Singe or multi role
 - DB (dynamic) or Configure based role definition
