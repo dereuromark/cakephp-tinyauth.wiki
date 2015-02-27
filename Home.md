@@ -6,6 +6,11 @@ NOTE: Docs moved into [repo](https://github.com/dereuromark/cakephp-tinyauth/tre
 ## Notes
 Planned features (not yet available):
 - AuthShell for easy CLI access / setup
+  * `cake tiny [add/remove] [Plugin.prefix/Controller] [action(s)|*] [role(s)|*]`
+  * `cake tiny add MyAuth.admin/MyAuth myAction admin,mod`
+  * `cake tiny remove MyAuth.admin/MyAuth myAction admin`
+  * automatic cleanup / alphabetical ordering included
+  * Maybe some automatic actions retrieval via `cake tiny sync`?
 - Web frontend to optionally allow dynamic access rights
 
 ## Old docs
