@@ -10,7 +10,7 @@ Planned features (not yet available):
   * `cake auth add MyAuth.admin/MyAuth myAction admin,mod`
   * `cake auth remove MyAuth.admin/MyAuth myAction admin`
   * automatic cleanup / alphabetical ordering included
-  * Maybe some automatic actions retrieval via `cake tiny sync`?
+  * Maybe some automatic actions retrieval via `cake auth sync`?
 - Web frontend to optionally allow dynamic access rights
 
 ## Old docs
