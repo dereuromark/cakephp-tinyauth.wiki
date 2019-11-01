@@ -3,9 +3,9 @@
 | Queue plugin | CakePHP core | PHP min |
 | --- | --- | --- |
 | 0.x | 2.x | PHP 5.4 |
-| 1.x | 3.x | PHP 5.6 |
-| 2.x (planned) | 3.8+ | PHP 5.6 |
-| 3.x (planned) | 4.0+ | PHP 7.2 |
+| 1.x (master branch) | 3.x | PHP 5.6 |
+| 2.x (develop branch, planned) | 3.8+ | PHP 5.6 |
+| 3.x (cake4 branch, planned) | 4.0+ | PHP 7.2 |
 
 
 ## Notes
