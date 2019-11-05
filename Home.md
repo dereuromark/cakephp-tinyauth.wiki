@@ -16,7 +16,7 @@ Planned features (not yet available):
   * `cake auth remove MyAuth.admin/MyAuth myAction admin`
   * automatic cleanup / alphabetical ordering included
   * Maybe some automatic actions retrieval via `cake auth sync`?
-- Web frontend to optionally allow dynamic access rights
+- Web frontend to optionally allow dynamic access rights: https://github.com/dereuromark/cakephp-tinyauth-backend
 
 ## Old docs
 Most of the [docs](http://www.dereuromark.de/2011/12/18/tinyauth-the-fastest-and-easiest-authorization-for-cake2/) is still valid, with the exception of the migration changes above.
