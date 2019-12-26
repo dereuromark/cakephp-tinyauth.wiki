@@ -1,6 +1,6 @@
 ## CakePHP version map
 
-| Queue plugin | branch | CakePHP core | PHP min |
+| TinyAuth plugin | branch | CakePHP core | PHP min |
 | --- | --- |  --- | --- |
 | 0.x [EOL] | | 2.x | PHP 5.4 |
 | 1.x [EOL] |  | 3.x | PHP 5.6 |
