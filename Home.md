@@ -4,7 +4,7 @@
 | --- | --- |  --- | --- |
 | 0.x [EOL] | | 2.x | PHP 5.4 |
 | 1.x [EOL] |  | 3.x | PHP 5.6 |
-| 2.x [EOL] | cake2 | 3.8+ | PHP 5.6 |
+| 2.x [EOL] | cake3 | 3.8+ | PHP 5.6 |
 | 3.x | master | 4.0+ | PHP 7.2 |
 | 4.x (planned) | cake5 | 5.0+ | PHP 8.1 |
 
