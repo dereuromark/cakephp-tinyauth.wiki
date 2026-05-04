@@ -6,7 +6,7 @@
 | 1.x [EOL] |  | 3.x | PHP 5.6 |
 | 2.x [EOL] | cake3 | 3.8+ | PHP 5.6 |
 | 3.x | cake4 | 4.x | PHP 7.2 |
-| 4.x | (tag 4.5.3) | 5.1+ | PHP 8.1 |
+| 4.x [EOL] | (tag 4.5.3) | 5.1+ | PHP 8.1 |
 | 5.x | master | 5.1+ | PHP 8.2 |
 
 
